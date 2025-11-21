@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  font-family: "Abel", Helvetica, sans-serif;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 1rem;
+}
+
+.wrapper {
+  width: 100%;
+  height: 100vh;
+  margin: 0 auto;
+}
+
+/* top navbar section start */
+
+.top-nav {
+  width: 100%;
+  height: auto;
+  padding: 1rem 8rem 1rem 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top-nav .logo img {
+  width: 10rem;
+}
+
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+.top-nav .lang-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-family: "Inter", sans-serif;
+  gap: 0.5rem;
+}
+
+.lang-switcher a,
+p {
+  text-decoration: none;
+  color: #f9f9ed;
+  font-weight: 400;
+}
+
+/* top navbar section end */
+
+/* navbar section start */
+
+.menu-trigger {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: auto;
+  width: 50px;
+  height: 100%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  background: #222;
+}
+
+.menu-trigger:hover {
+  border-left: none;
+}
+
+.menu-trigger:hover > .bars > span:first-of-type,
+.menu-trigger:hover > .bars > span:last-of-type {
+  transform: translateY(-5px);
+  opacity: 0;
+}
+
+.menu-trigger:hover > .bars > span:nth-of-type(2) {
+  transform: scaleY(1.2);
+  transform-origin: center bottom;
+}
+
+.menu-trigger:hover > .menu {
+  transform: translateX(-40px);
+}
+
+.menu-trigger:hover > .menu > ul > li > a {
+  transform: translateY(0);
+}
+
+.menu-trigger:hover > p {
+  transform: translateY(40px) rotate(90deg);
+  opacity: 1;
+}
+
+.menu-trigger > p {
+  color: #aaa;
+  transform: translateY(60px) rotate(90deg);
+  margin-top: 30px;
+  font-weight: bold;
+  letter-spacing: 0.12rem;
+  transition: all 0.4s ease;
+  position: absolute;
+  opacity: 0;
+  font-size: 0.9rem;
+  z-index: 10;
+}
+
+.bars {
+  display: flex;
+  width: 50%;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.bars > span {
+  width: 4px;
+  height: 40px;
+  background: #666;
+  transition: all 0.4s ease;
+}
+
+.menu {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: auto;
+  background: #222;
+  height: 100%;
+  border-left: 1px solid #444;
+  width: 450px;
+  transform: translateX(calc(100% - 50px));
+  transition: all 0.8s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+  padding: 150px 50px 50px 100px;
+  will-change: transform;
+}
+
+.menu > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu > ul:hover > li:not(:hover) {
+  color: rgba(249, 249, 237, 0.5);
+}
+
+.menu > ul > li {
+  color: #f9f9ed;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 10px 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.menu > ul > li:first-of-type {
+  padding-top: 0;
+}
+
+.menu > ul > li:last-of-type {
+  padding-bottom: 0;
+}
+
+.menu > ul > li > a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+  position: relative;
+  transform: translateY(calc(100% + 10px));
+}
+
+.menu > ul > li:nth-of-type(1) > a {
+  transition: transform 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86) 0.1s,
+    color 0.2s ease;
+}
+.menu > ul > li:nth-of-type(2) > a {
+  transition: transform 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86) 0.2s,
+    color 0.2s ease;
+}
+.menu > ul > li:nth-of-type(3) > a {
+  transition: transform 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86) 0.3s,
+    color 0.2s ease;
+}
+.menu > ul > li:nth-of-type(4) > a {
+  transition: transform 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86) 0.4s,
+    color 0.2s ease;
+}
+.menu > ul > li:nth-of-type(5) > a {
+  transition: transform 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86) 0.5s,
+    color 0.2s ease;
+}
+
+.menu > ul > li > a {
+  transform: translateY(calc(100% + 10px));
+}
+
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+
+.nav-info {
+  line-height: 0.5rem;
+  padding-top: 2rem;
+  color: #fff;
+  opacity: 40%;
+  font-size: 0.8rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-info a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* navbar section end */
+
+/* hero section start */
+
+.hero-section {
+  width: 100%;
+  height: 100vh;
+  background-image: url(../assets/hero-img.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.hero-desc {
+  padding: 13rem 0 0 8rem;
+  font-family: "Lato", sans-serif;
+}
+
+.hero-desc h1 {
+  font-size: 3rem;
+  color: #fff;
+  margin: 0 auto;
+  text-transform: uppercase;
+  letter-spacing: 0.4rem;
+  transform: scaleY(0.9);
+  display: inline-block;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.hero-desc p {
+  font-size: 1rem;
+  width: 25rem;
+  line-height: 2rem;
+  text-transform: uppercase;
+  transform: scaleY(0.9);
+  letter-spacing: 0.2rem;
+}
+
+/* hero section end */
+.hero-section {
+  transition: background-image 1s ease-in-out;
+  background-position: center;
+}
+
+

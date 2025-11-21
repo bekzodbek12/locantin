@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Cantin | Official</title>
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Abel"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- ----- header section start ----- -->
+      <header class="header-section">
+        <!-- navbar -->
+        <div class="menu-trigger">
+          <div class="bars">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <p>MENU</p>
+
+          <div class="menu">
+            <ul>
+              <li>
+                <a href="#new-arrivals">New Arrivals</a>
+              </li>
+              <li>
+                <a href="#woman">Woman</a>
+              </li>
+              <li>
+                <a href="#man">Man</a>
+              </li>
+              <li>
+                <a href="#releases">Releases</a>
+              </li>
+              <li>
+                <a href="#stores">Stores</a>
+              </li>
+
+              <div class="nav-info">
+                <p>15a, Sportchilar st.</p>
+                <p>Microdistrict 1</p>
+                <p>Namangan, Uzbekistan</p>
+                <br />
+                <br />
+                <a href="#" target="_blank">Maps</a>
+                <a href="">info@gmail.com</a>
+                <p>+998 99 123 45 76</p>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <!-- ----- header section end ----- -->
+
+      <main>
+        <!-- ----- hero section start ----- -->
+
+        <section class="hero-section">
+          <div class="top-nav">
+            <div class="logo">
+              <a href=""><img src="assets/logo.png" alt="logo" /></a>
+            </div>
+
+            <div class="lang-switcher">
+              <a href="">UZ</a>
+              <p>/</p>
+              <a id="rus" href="">RUS</a>
+            </div>
+          </div>
+
+          <div class="hero-desc">
+            <h1>Kostyumar</h1>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing, blanditiis.
+            </p>
+          </div>
+        </section>
+
+        <!-- ----- hero section end ----- -->
+      </main>
+    </div>
+  </body>
+</html>
+<script>
+  const hero = document.querySelector(".hero-section");
+
+  // rasm URLlari
+  const images = [
+    "https://images.pexels.com/photos/532220/pexels-photo-532220.jpeg",
+    "https://images.pexels.com/photos/3756340/pexels-photo-3756340.jpeg",
+    "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg"
+  ];
+
+  let index = 0;
+
+  function changeBg() {
+    index = (index + 1) % images.length;
+    hero.style.backgroundImage = `url(${images[index]})`;
+  }
+
+  // 5 sekundda avtomatik almashsin
+  setInterval(changeBg, 5000);
+</script>
+
